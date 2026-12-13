@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little World Called Us ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background music -->
+    <audio id="backgroundMusic" loop>
+        <source src="audio/our-song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <!-- Floating hearts -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Music button -->
+    <button id="musicButton" class="music-button" onclick="toggleMusic()">
+        🎵 Play Our Song
+    </button>
+
+    <main class="website">
+
+        <!-- SLIDE 1: WELCOME -->
+        <section class="slide active" id="slide1">
+            <div class="glass-card">
+                <p class="small-heading">A little place made with love</p>
+                <h1>Welcome to Our Little World</h1>
+                <h2>Shameel <span class="heart">❤️</span> Romaisa</h2>
+
+                <img src="images/romaisa1.jpg"
+                     alt="Romaisa"
+                     class="main-photo">
+
+                <p class="message">
+                    Some people come into our lives and make everything
+                    more beautiful. You are that person for me.
+                </p>
+
+                <p class="urdu">
+                    تم میری زندگی کی سب سے خوبصورت کہانی ہو ❤️
+                </p>
+
+                <button class="main-btn" onclick="goToSlide(2)">
+                    Open My Heart 💌
+                </button>
+            </div>
+        </section>
+
+
+        <!-- SLIDE 2: LOVE LETTER -->
+        <section class="slide" id="slide2">
+            <div class="glass-card">
+                <p class="small-heading">A letter from my heart</p>
+                <h1>Dear Romaisa ❤️</h1>
+
+                <img src="images/shameel1.jpg"
+                     alt="Shameel"
+                     class="side-photo">
+
+                <div class="letter">
+                    <p>My dearest Romaisa,</p>
+
+                    <p>
+                        I don't know how to explain what you mean to me.
+                        Sometimes, even a thousand words are not enough
+                        to express what my heart feels.
+                    </p>
+
+                    <p>
+                        You bring a smile to my face without even trying.
+                        Your presence makes my ordinary days special,
+                        and every conversation with you becomes a memory
+                        I want to keep forever.
+                    </p>
+
+                    <p>
+                        I may not be perfect, but my feelings for you
+                        are real. I want to keep choosing you, caring
+                        for you, and building beautiful memories with you.
+                    </p>
+
+                    <p>
+                        No matter how far apart we are, you always have
+                        a special place in my heart.
+                    </p>
+
+                    <p class="signature">
+                        Forever yours,<br>
+                        Shameel ❤️
+                    </p>
+                </div>
+
+                <button class="main-btn" onclick="goToSlide(3)">
+                    Read Something Special 🌹
+                </button>
+            </div>
+        </section>
+
+
+        <!-- SLIDE 3: URDU POETRY -->
+        <section class="slide" id="slide3">
+            <div class="glass-card">
+                <p class="small-heading">A few words for you</p>
+                <h1>For My Beautiful Romaisa 🌙</h1>
+
+                <img src="images/romaisa2.jpg"
+                     alt="Romaisa"
+                     class="side-photo">
+
+                <div class="poetry-box">
+                    <p class="urdu">
+                        تم سے مل کر یہ احساس ہوا ہے مجھے،
+                        <br>
+                        محبت کتنی خوبصورت ہوتی ہے۔
+                    </p>
+                </div>
+
+                <div class="poetry-box">
+                    <p class="urdu">
+                        فاصلے چاہے کتنے بھی ہوں درمیان،
+                        <br>
+                        دل ہمیشہ تمہارے پاس رہتا ہے۔
+                    </p>
+                </div>
+
+                <div class="poetry-box">
+                    <p class="urdu">
+                        میری ہر دعا میں تم شامل ہو،
+                        <br>
+                        میری ہر خوشی کی وجہ تم ہو۔ ❤️
+                    </p>
+                </div>
+
+                <button class="main-btn" onclick="showRandomShayari()">
+                    One More Shayari ✨
+                </button>
+
+                <p id="shayariMessage" class="urdu special-message"></p>
+
+                <button class="main-btn" onclick="goToSlide(4)">
+                    Let's Make a Memory 💕
+                </button>
+            </div>
+        </section>
+
+
+        <!-- SLIDE 4: ACTIVITIES -->
+        <section class="slide" id="slide4">
+            <div class="glass-card">
+                <p class="small-heading">A little fun between us</p>
+                <h1>Our Little Moments 💗</h1>
+
+                <div class="activity-box">
+                    <h2>How Much Do You Love Me? 😍</h2>
+                    <input type="range" id="love-slider"
+                           min="0" max="100" value="50">
+
+                    <h2 id="love-number">50%</h2>
+                    <p id="love-message">
+                        I know your love is beyond numbers! ❤️
+                    </p>
+                </div>
+
+                <div class="activity-box">
+                    <h2>Our Dream Date 🌹</h2>
+                    <p>If we could go anywhere together, choose a date:</p>
+
+                    <input type="date" id="datePicker">
+
+                    <button class="main-btn" onclick="chooseDate()">
+                        Choose Our Date 💕
+                    </button>
+
+                    <p id="date-message" class="special-message"></p>
+                </div>
+
+                <div class="activity-box">
+                    <h2>A Hug From Me 🤗</h2>
+
+                    <button class="main-btn" onclick="sendHug()">
+                        Open Your Hug 💌
+                    </button>
+
+                    <p id="hug-message" class="special-message"></p>
+                </div>
+
+                <button class="main-btn" onclick="goToSlide(5)">
+                    One Last Surprise 🎁
+                </button>
+            </div>
+        </section>
+
+
+        <!-- SLIDE 5: FINAL SURPRISE -->
+        <section class="slide" id="slide5">
+            <div class="glass-card">
+                <p class="small-heading">And finally...</p>
+                <h1>My Favourite Person ❤️</h1>
+
+                <div class="photo-gallery">
+                    <img src="images/shameel2.jpg" alt="Shameel">
+                    <img src="images/romaisa1.jpg" alt="Romaisa">
+                </div>
+
+                <h2>Shameel & Romaisa</h2>
+
+                <div class="letter">
+                    <p>
+                        If I could make one wish, it would be to see you
+                        smiling every day.
+                    </p>
+
+                    <p>
+                        I want to make memories with you, laugh with you,
+                        support you, and be there for you through every
+                        chapter of life.
+                    </p>
+
+                    <p>
+                        Thank you for being a beautiful part of my world.
+                        This little website is just a small reminder of
+                        how special you are to me.
+                    </p>
+
+                    <p class="urdu">
+                        تم ہو تو سب کچھ خوبصورت لگتا ہے۔ ❤️
+                    </p>
+
+                    <p class="signature">
+                        With all my love,<br>
+                        Your Shameel ❤️
+                    </p>
+                </div>
+
+                <button class="main-btn" onclick="sendKiss()">
+                    Send Me a Kiss 😘
+                </button>
+
+                <p id="kiss-message" class="special-message"></p>
+
+                <button class="main-btn secondary-btn"
+                        onclick="goToSlide(1)">
+                    Read It Again 💗
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Navigation -->
+    <div class="navigation">
+        <button id="prev-btn" onclick="changeSlide(-1)">
+            ❮ Previous
+        </button>
+
+        <div class="dots">
+            <span class="dot active-dot" onclick="goToSlide(1)"></span>
+            <span class="dot" onclick="goToSlide(2)"></span>
+            <span class="dot" onclick="goToSlide(3)"></span>
+            <span class="dot" onclick="goToSlide(4)"></span>
+            <span class="dot" onclick="goToSlide(5)"></span>
+        </div>
+
+        <button id="next-btn" onclick="changeSlide(1)">
+            Next ❯
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
